@@ -1,0 +1,14 @@
+C:\Users\PC\RiderProjects\Baitapclassvainterface\Baitapclassvainterface\bin\Debug\net10.0\Baitapclassvainterface.exe
+C:\Users\PC\RiderProjects\Baitapclassvainterface\Baitapclassvainterface\bin\Debug\net10.0\Baitapclassvainterface.deps.json
+C:\Users\PC\RiderProjects\Baitapclassvainterface\Baitapclassvainterface\bin\Debug\net10.0\Baitapclassvainterface.runtimeconfig.json
+C:\Users\PC\RiderProjects\Baitapclassvainterface\Baitapclassvainterface\bin\Debug\net10.0\Baitapclassvainterface.dll
+C:\Users\PC\RiderProjects\Baitapclassvainterface\Baitapclassvainterface\bin\Debug\net10.0\Baitapclassvainterface.pdb
+C:\Users\PC\RiderProjects\Baitapclassvainterface\Baitapclassvainterface\obj\Debug\net10.0\Baitapclassvainterface.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\RiderProjects\Baitapclassvainterface\Baitapclassvainterface\obj\Debug\net10.0\Baitapclassvainterface.AssemblyInfoInputs.cache
+C:\Users\PC\RiderProjects\Baitapclassvainterface\Baitapclassvainterface\obj\Debug\net10.0\Baitapclassvainterface.AssemblyInfo.cs
+C:\Users\PC\RiderProjects\Baitapclassvainterface\Baitapclassvainterface\obj\Debug\net10.0\Baitapclassvainterface.csproj.CoreCompileInputs.cache
+C:\Users\PC\RiderProjects\Baitapclassvainterface\Baitapclassvainterface\obj\Debug\net10.0\Baitapclassvainterface.dll
+C:\Users\PC\RiderProjects\Baitapclassvainterface\Baitapclassvainterface\obj\Debug\net10.0\refint\Baitapclassvainterface.dll
+C:\Users\PC\RiderProjects\Baitapclassvainterface\Baitapclassvainterface\obj\Debug\net10.0\Baitapclassvainterface.pdb
+C:\Users\PC\RiderProjects\Baitapclassvainterface\Baitapclassvainterface\obj\Debug\net10.0\Baitapclassvainterface.genruntimeconfig.cache
+C:\Users\PC\RiderProjects\Baitapclassvainterface\Baitapclassvainterface\obj\Debug\net10.0\ref\Baitapclassvainterface.dll
