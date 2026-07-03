@@ -62,7 +62,7 @@ void AddWarrior()
     int hp = int.Parse(Console.ReadLine());
     Console.WriteLine("Nhap chi so tan cong:");
     int attack =  int.Parse(Console.ReadLine());
-    characters[Count++] = new Warrior(Count, name, hp, hp);
+    characters[Count++] = new Warrior(Count, name, hp, attack);
 }
 
 void AddArcher()
